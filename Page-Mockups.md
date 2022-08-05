@@ -16,4 +16,10 @@
 6. Guest Lobby
 <img width="483" alt="Screenshot 2022-08-05 at 8 33 38 PM" src="https://user-images.githubusercontent.com/99533431/183105388-a40b375f-e99e-4b85-a01c-5f96c134b681.png">
 
-7. 
+7. Rat Race
+<img width="500" alt="Screenshot 2022-08-05 at 8 41 44 PM" src="https://user-images.githubusercontent.com/99533431/183107019-e78e2fe2-84d7-41b8-88f9-a3cd40fd58d2.png">
+
+8. Fast Track
+<img width="482" alt="Screenshot 2022-08-05 at 8 37 21 PM" src="https://user-images.githubusercontent.com/99533431/183106132-bd754c57-2145-4e1d-9b8c-6025e87945f0.png">
+
+9. 
