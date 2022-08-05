@@ -17,6 +17,10 @@
 
 ![bigDealFlow](https://user-images.githubusercontent.com/99522211/183106686-706453e5-bed3-42ff-a85c-2d58bf1bba7f.png)
 
+5. Payday Flow
+
+![paydayFlow](https://user-images.githubusercontent.com/99522211/183107762-030cffab-3219-4b5c-8e02-926b7cddbc7d.png)
+
 
 
 
