@@ -13,3 +13,10 @@
 
 ![joinFlow](https://user-images.githubusercontent.com/99522211/183087569-0bcdff25-1471-47b1-bd43-a18645ea0a0d.png)
 
+4. Big Deal Flow
+
+![bigDealFlow](https://user-images.githubusercontent.com/99522211/183106686-706453e5-bed3-42ff-a85c-2d58bf1bba7f.png)
+
+
+
+
