@@ -6,11 +6,11 @@
 
 2. Host Flow
 
-![hostFlow](https://user-images.githubusercontent.com/99522211/183086126-1c83fb0f-1ec8-4417-a18a-c014d05acc77.png)
+![hostFlow](https://user-images.githubusercontent.com/99522211/183234723-cf041a63-757b-48b4-8b86-acecafa6a115.png)
 
 3. Join Flow
 
-![joinFlow](https://user-images.githubusercontent.com/99522211/183087569-0bcdff25-1471-47b1-bd43-a18645ea0a0d.png)
+![joinFlow](https://user-images.githubusercontent.com/99522211/183234856-8396c551-2805-4918-8528-d99c05d50325.png)
 
 4. Deal Flow
 
@@ -55,4 +55,12 @@
 14. Loan Flow 
 
 ![loanFlow](https://user-images.githubusercontent.com/99522211/183234620-9c83d362-d729-438a-a953-020c82212bd7.png)
+
+15. Login Flow
+
+![loginFlow](https://user-images.githubusercontent.com/99522211/183235137-4d4e89b9-fd9d-459b-b7b9-c9571c035027.png)
+
+16. Register Flow
+
+![registerFlow](https://user-images.githubusercontent.com/99522211/183235140-75c6d1f1-4a91-4a34-bc73-6e5489b7dcdc.png)
 
