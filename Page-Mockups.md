@@ -49,12 +49,20 @@
 
 ![Baby](https://user-images.githubusercontent.com/99533431/183234610-bb148b42-d02f-4cf2-bff2-a787ca15cfc3.png)
 
-
-
-11. Fast Track
+12. Fast Track
 
 ![Fast track](https://user-images.githubusercontent.com/99533431/183233919-55679f2e-86f9-46ec-a462-f4910478eb47.png)
 
-12.Fast track profile
+13.Fast track profile
 
 ![Fast track profile](https://user-images.githubusercontent.com/99533431/183233880-124a1a5d-4094-4d1b-90e7-53272ca851b8.png)
+
+14. Fast track cards
+
+![Screenshot 2022-08-06 at 10 28 04 AM](https://user-images.githubusercontent.com/99533431/183234672-f5467754-9997-4940-9df2-9c8455384756.png)
+
+![Screenshot 2022-08-06 at 10 28 20 AM](https://user-images.githubusercontent.com/99533431/183234684-ef8ba77b-8a3f-42b6-a3bf-0228c
+
+![Screenshot 2022-08-06 at 10 28 44 AM](https://user-images.githubusercontent.com/99533431/183234696-985c88a0-bee1-4a4c-8bf8-b8e4287c10ea.png)
+dfa31ef.png)
+
