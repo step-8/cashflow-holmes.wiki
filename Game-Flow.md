@@ -36,6 +36,19 @@
 
 ![charityFlow](https://user-images.githubusercontent.com/99522211/183233333-3a542550-7038-4268-8947-9be081ef56de.png)
 
+10. Market Flow
+
+
+11. Doodad Flow
+
+![doodadFlow](https://user-images.githubusercontent.com/99522211/183233789-586558a3-e692-4063-a0c4-b2d40ab6f12a.png)
+
+12. Fast Track Flow
+
+![fastTrackFlow](https://user-images.githubusercontent.com/99522211/183233952-b10a158e-f533-4ce0-8793-2e1be0550b05.png)
+
+
+
 
 
 
