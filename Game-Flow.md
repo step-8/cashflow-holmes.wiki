@@ -38,6 +38,7 @@
 
 10. Market Flow
 
+![marketFlow](https://user-images.githubusercontent.com/99522211/183234197-260cded9-3d3b-4f2d-b3ee-43a5898f89f1.png)
 
 11. Doodad Flow
 
