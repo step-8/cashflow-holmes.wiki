@@ -31,11 +31,30 @@
 
 ![Others page view](https://user-images.githubusercontent.com/99533431/183233841-7ee4cf21-86dc-4b74-be90-f6b7e38e5197.png)
 
-10. Fast Track
+10. Cash legder
+
+![Cash legder](https://user-images.githubusercontent.com/99533431/183234223-9e1d268f-2e9a-486f-b03a-6bacd989f84f.png)
+
+11. Rat race cards
+
+![Deals](https://user-images.githubusercontent.com/99533431/183234336-89f9ae9a-cc17-432a-b04e-3086110939c3.png)
+
+![Doodad](https://user-images.githubusercontent.com/99533431/183234382-7ad553ee-fcc4-4428-9c31-267886d61207.png)
+
+![Market](https://user-images.githubusercontent.com/99533431/183234452-17a9ecda-2d4a-4e1c-94cf-2b5e301336e9.png)
+
+![Charity](https://user-images.githubusercontent.com/99533431/183234542-59bb24f8-ff26-4ad8-96c6-d2bdb589fd09.png)
+
+![Downsized](https://user-images.githubusercontent.com/99533431/183234587-3b75b766-6e16-4336-bcb9-89c9b762d678.png)
+
+![Baby](https://user-images.githubusercontent.com/99533431/183234610-bb148b42-d02f-4cf2-bff2-a787ca15cfc3.png)
+
+
+
+11. Fast Track
 
 ![Fast track](https://user-images.githubusercontent.com/99533431/183233919-55679f2e-86f9-46ec-a462-f4910478eb47.png)
 
-11.Fast track profile
+12.Fast track profile
 
 ![Fast track profile](https://user-images.githubusercontent.com/99533431/183233880-124a1a5d-4094-4d1b-90e7-53272ca851b8.png)
-
