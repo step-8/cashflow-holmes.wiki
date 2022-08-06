@@ -1,7 +1,3 @@
-## Mockups
-
-### Contents
-
 1. Register Page 
 <img id="sign-up" width="500" alt="sign up page" src="https://user-images.githubusercontent.com/99533431/183102246-1f54131f-0262-41c5-b13f-72ee0cbea6c6.png">
 
