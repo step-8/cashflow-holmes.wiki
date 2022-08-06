@@ -2,27 +2,7 @@
 
 ### Contents
 
-![signup](#sign-up)
-
-<nav>
-  <ol>
-    <li><a href="#sign-up">Sign Up Page</a></li>
-    <li><a href="#login">Login Page</a></li>
-    <li><a href="#home-page">Home Page</a></li>
-    <li><a href="#join-popup">Join Popup</a></li>
-    <li><a href="host-lobby">Host Lobby</a></li>
-    <li><a href="">Page</a></li>
-    <li><a href="">Page</a></li>
-    <li><a href="">Page</a></li>
-    <li><a href="">Page</a></li>
-    <li><a href="">Page</a></li>
-    <li><a href="">Page</a></li>
-    <li><a href="">Page</a></li>
-    <li><a href="">Page</a></li>
-  </ol>
-</nav>
-
-1. Sign Up Page 
+1. Register Page 
 <img id="sign-up" width="500" alt="sign up page" src="https://user-images.githubusercontent.com/99533431/183102246-1f54131f-0262-41c5-b13f-72ee0cbea6c6.png">
 
 2. Login Page
@@ -43,7 +23,19 @@
 7. Rat Race
 <img id="rat-race" width="500" alt="Screenshot 2022-08-05 at 8 41 44 PM" src="https://user-images.githubusercontent.com/99533431/183107019-e78e2fe2-84d7-41b8-88f9-a3cd40fd58d2.png">
 
-8. Fast Track
-<img id="fast-track" width="500" alt="Screenshot 2022-08-05 at 8 37 21 PM" src="https://user-images.githubusercontent.com/99533431/183106132-bd754c57-2145-4e1d-9b8c-6025e87945f0.png">
+8. Rat Race Profile
 
-9. 
+![Rat race profile](https://user-images.githubusercontent.com/99533431/183233705-6dda87ed-d655-4eed-bd87-954ccf06eb36.png)
+
+9. Others page view
+
+![Others page view](https://user-images.githubusercontent.com/99533431/183233841-7ee4cf21-86dc-4b74-be90-f6b7e38e5197.png)
+
+10. Fast Track
+
+![Fast track](https://user-images.githubusercontent.com/99533431/183233919-55679f2e-86f9-46ec-a462-f4910478eb47.png)
+
+11.Fast track profile
+
+![Fast track profile](https://user-images.githubusercontent.com/99533431/183233880-124a1a5d-4094-4d1b-90e7-53272ca851b8.png)
+
