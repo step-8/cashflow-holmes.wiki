@@ -61,8 +61,6 @@
 
 ![Screenshot 2022-08-06 at 10 28 04 AM](https://user-images.githubusercontent.com/99533431/183234672-f5467754-9997-4940-9df2-9c8455384756.png)
 
-![Screenshot 2022-08-06 at 10 28 20 AM](https://user-images.githubusercontent.com/99533431/183234684-ef8ba77b-8a3f-42b6-a3bf-0228c
+![Screenshot 2022-08-06 at 10 28 20 AM](https://user-images.githubusercontent.com/99533431/183234684-ef8ba77b-8a3f-42b6-a3bf-0228cdfa31ef.png)
 
 ![Screenshot 2022-08-06 at 10 28 44 AM](https://user-images.githubusercontent.com/99533431/183234696-985c88a0-bee1-4a4c-8bf8-b8e4287c10ea.png)
-dfa31ef.png)
-
