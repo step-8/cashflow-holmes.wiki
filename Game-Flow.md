@@ -4,7 +4,6 @@
 
 ![gameFlow](https://user-images.githubusercontent.com/99522211/183086327-2a6c74e7-6e68-4a1a-bb63-e20830e5bd38.png)
 
-
 2. Host Flow
 
 ![hostFlow](https://user-images.githubusercontent.com/99522211/183086126-1c83fb0f-1ec8-4417-a18a-c014d05acc77.png)
@@ -13,18 +12,29 @@
 
 ![joinFlow](https://user-images.githubusercontent.com/99522211/183087569-0bcdff25-1471-47b1-bd43-a18645ea0a0d.png)
 
-4. Big Deal Flow
+4. Deal Flow
+
+![dealFlow](https://user-images.githubusercontent.com/99522211/183232376-5c9becea-0ab6-464b-a045-1a67a27affb1.png)
+
+5. Big Deal Flow
 
 ![bigDealFlow](https://user-images.githubusercontent.com/99522211/183106686-706453e5-bed3-42ff-a85c-2d58bf1bba7f.png)
 
-5. Payday Flow
+6. Small Deal Flow
+
+![smallDealFlow](https://user-images.githubusercontent.com/99522211/183233146-15ad06fa-8f1c-4d74-8f37-ba99f3514c25.png)
+
+7. Payday Flow
 
 ![paydayFlow](https://user-images.githubusercontent.com/99522211/183107762-030cffab-3219-4b5c-8e02-926b7cddbc7d.png)
 
-6. Landed on Baby Flow
+8. Landed on Baby Flow
 
 ![landedOnBabyFlow](https://user-images.githubusercontent.com/99522211/183108212-739aef6f-c1f7-4b0c-8507-120831fc79b3.png)
 
+9. Charity Flow
+
+![charityFlow](https://user-images.githubusercontent.com/99522211/183233333-3a542550-7038-4268-8947-9be081ef56de.png)
 
 
 
