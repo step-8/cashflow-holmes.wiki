@@ -2,14 +2,12 @@
 
 ### Contents
 
-1. Sign up []
-
 <nav>
   <ol>
-    <li><a href="sign-up">Sign Up Page</a></li>
-    <li><a href="login">Login Page</a></li>
-    <li><a href="home-page">Home Page</a></li>
-    <li><a href="join-popup">Join Popup</a></li>
+    <li><a href="#sign-up">Sign Up Page</a></li>
+    <li><a href="#login">Login Page</a></li>
+    <li><a href="#home-page">Home Page</a></li>
+    <li><a href="#join-popup">Join Popup</a></li>
     <li><a href="host-lobby">Host Lobby</a></li>
     <li><a href="">Page</a></li>
     <li><a href="">Page</a></li>
