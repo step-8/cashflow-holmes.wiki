@@ -2,6 +2,8 @@
 
 ### Contents
 
+1. Sign up []
+
 <nav>
   <ol>
     <li><a href="sign-up">Sign Up Page</a></li>
