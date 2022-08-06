@@ -44,12 +44,15 @@
 
 ![doodadFlow](https://user-images.githubusercontent.com/99522211/183233789-586558a3-e692-4063-a0c4-b2d40ab6f12a.png)
 
-12. Fast Track Flow
+12. Downsized Flow
+
+![downSized](https://user-images.githubusercontent.com/99522211/183234384-3efaff74-109f-4159-b004-b851378226cf.png)
+
+13. Fast Track Flow
 
 ![fastTrackFlow](https://user-images.githubusercontent.com/99522211/183233952-b10a158e-f533-4ce0-8793-2e1be0550b05.png)
 
+14. Loan Flow 
 
-
-
-
+![loanFlow](https://user-images.githubusercontent.com/99522211/183234620-9c83d362-d729-438a-a953-020c82212bd7.png)
 
